@@ -97,11 +97,6 @@ Shows the distribution of sales/orders across Cash, Credit Card, Debit Card, Net
 
 ![Sales by Payment Method](Screenshots/05_Sales_by_Payment_Method.png)
 
-### 5. Top Customers
-
-Identifies customers contributing significantly to overall sales performance.
-
-![Top Customers](Screenshots/06_Top_Customers.png)
 
 ## 🔍 Key Business Insights
 
